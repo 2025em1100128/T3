@@ -1,0 +1,6 @@
+{
+  "model_name": "logistic_regression_baseline",
+  "model_version": "v_20260802_120444",
+  "promoted_at": "2026-08-02T12:04:44",
+  "promotion_rule": "AUC >= 0.75 and candidate_AUC >= baseline_AUC -0.01"
+}

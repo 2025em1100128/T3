@@ -1,0 +1,81 @@
+Age,Attrition,BusinessTravel,DailyRate,Department,DistanceFromHome,Education,EducationField,EmployeeCount,EmployeeNumber,EnvironmentSatisfaction,Gender,HourlyRate,JobInvolvement,JobLevel,JobRole,JobSatisfaction,MaritalStatus,MonthlyIncome,MonthlyRate,NumCompaniesWorked,Over18,OverTime,PercentSalaryHike,PerformanceRating,RelationshipSatisfaction,StandardHours,StockOptionLevel,TotalWorkingYears,TrainingTimesLastYear,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,YearsWithCurrManager
+21,No,Travel_Rarely,1328,Research & Development,2,3,Life Sciences,1,94,3.0,Male,76,3,1,Research Scientist,2,Married,1486,4956,0,Y,No,23,4,4,80,1,6,3,3,5,4,0,4
+23,Yes,Travel_Frequently,307,Research & Development,29,2,Medical,1,355,3.0,Male,71,2,1,Laboratory Technician,2,Single,1913,11652,0,Y,No,11,3,2,80,0,6,2,4,5,4,1,4
+24,Yes,Travel_Rarely,350,Sales,5,3,Marketing,1,485,,Female,34,3,1,Sales Representative,3,Single,1568,9150,1,Y,Yes,13,3,2,80,0,1,2,3,1,0,0,0
+24,No,Travel_Rarely,931,Research & Development,14,3,Medical,1,252,4.0,Female,72,3,1,Research Scientist,2,Married,1515,4673,1,Y,No,13,3,4,80,1,8,5,3,8,7,1,6
+25,No,Travel_Frequently,560,Research & Development,1,4,Other,1,1431,4.0,Male,91,3,1,Research Scientist,1,Divorced,1647,20284,5,Y,No,14,3,3,80,2,10,2,3,4,3,1,3
+34,No,Travel_Rarely,1485,Research & Development,18,3,Medical,1,550,3.0,Female,87,3,2,Manufacturing Director,3,Divorced,2645,26314,2,Y,No,14,3,3,80,1,19,5,2,10,7,0,8
+21,Yes,Travel_Rarely,1475,Sales,13,2,Marketing,1,1933,4.0,Female,84,3,2,Sales Executive,3,Single,5419,23352,3,Y,Yes,11,3,4,80,0,6,0,3,2,0,2,2
+24,No,Travel_Frequently,827,Research & Development,1,4,Other,1,998,3.0,Female,84,4,2,Healthcare Representative,2,Married,3018,20161,1,Y,Yes,13,3,1,80,1,6,2,3,6,5,1,2
+21,No,Travel_Rarely,232,Research & Development,19,3,Technical Degree,1,611,4.0,Male,34,3,2,Manufacturing Director,4,Divorced,2344,22645,4,Y,No,12,3,2,80,2,8,2,4,3,2,1,2
+24,No,Travel_Rarely,827,Research & Development,1,1,Life Sciences,1,134,4.0,Male,71,3,1,Research Scientist,1,Single,1625,15178,1,Y,No,13,3,4,80,0,1,2,3,1,0,0,0
+29,No,Non-Travel,105,Research & Development,9,3,Life Sciences,1,2022,4.0,Male,87,3,5,Manager,4,Single,10687,15302,2,Y,No,13,3,3,80,0,21,3,2,6,0,1,3
+32,No,Travel_Rarely,1473,Research & Development,8,4,Other,1,526,3.0,Female,74,3,2,Healthcare Representative,3,Divorced,2487,2227,4,Y,Yes,14,3,4,80,0,8,3,3,5,2,0,2
+18,No,Travel_Rarely,160,Research & Development,4,1,Medical,1,1735,,Female,51,3,1,Laboratory Technician,2,Single,1812,12862,1,Y,No,13,3,3,80,0,3,3,1,3,2,1,2
+22,No,Travel_Rarely,317,Research & Development,2,3,Life Sciences,1,548,,Female,43,1,2,Manufacturing Director,4,Single,3350,24793,2,Y,No,20,4,3,80,0,11,2,3,5,4,0,2
+24,Yes,Travel_Rarely,374,Research & Development,25,4,Life Sciences,1,911,1.0,Male,87,3,1,Laboratory Technician,4,Single,1537,18016,1,Y,Yes,24,4,3,80,0,1,2,1,1,0,0,1
+23,No,Travel_Rarely,655,Research & Development,7,4,Life Sciences,1,76,,Male,48,3,2,Laboratory Technician,4,Divorced,3253,9528,3,Y,No,22,4,4,80,1,10,3,2,7,7,1,7
+40,No,Travel_Rarely,821,Research & Development,5,2,Medical,1,522,1.0,Male,86,3,5,Research Director,1,Married,10673,8509,4,Y,No,11,3,3,80,1,24,4,2,4,2,1,2
+36,No,Travel_Frequently,1064,Research & Development,2,1,Life Sciences,1,1941,,Male,42,3,5,Research Director,4,Married,10538,13738,3,Y,No,15,3,4,80,0,28,3,3,5,4,4,3
+30,No,Travel_Frequently,692,Research & Development,11,3,Technical Degree,1,1985,4.0,Female,73,3,2,Laboratory Technician,3,Married,3477,26849,1,Y,No,11,3,1,80,1,10,2,4,10,9,9,4
+33,Yes,Travel_Rarely,935,Research & Development,3,3,Life Sciences,1,1333,1.0,Male,89,3,1,Laboratory Technician,1,Married,1299,14669,4,Y,No,12,3,3,80,0,10,4,4,3,2,1,2
+20,No,Travel_Rarely,199,Research & Development,6,3,Life Sciences,1,1162,4.0,Male,55,2,1,Research Scientist,3,Married,1396,7950,1,Y,No,13,3,3,80,1,4,0,3,4,2,2,2
+22,No,Non-Travel,1116,Research & Development,2,3,Medical,1,571,3.0,Female,49,3,1,Laboratory Technician,4,Single,1410,7181,0,Y,No,14,3,3,80,0,12,2,2,11,7,6,7
+38,No,Travel_Rarely,313,Research & Development,3,3,Medical,1,258,4.0,Female,98,3,4,Healthcare Representative,2,Single,7553,7192,3,Y,No,18,3,3,80,0,21,6,3,7,7,1,0
+33,No,Travel_Rarely,974,Research & Development,1,4,Medical,1,996,4.0,Female,91,3,1,Laboratory Technician,4,Divorced,1248,11005,3,Y,No,14,3,4,80,2,8,2,3,5,3,0,2
+31,No,Travel_Frequently,288,Research & Development,2,3,Life Sciences,1,1547,4.0,Male,40,3,3,Healthcare Representative,4,Married,5568,18611,2,Y,Yes,14,3,3,80,1,24,3,1,20,8,13,9
+28,No,Travel_Rarely,243,Sales,7,4,Marketing,1,709,4.0,Female,46,2,2,Sales Executive,4,Single,2215,7791,0,Y,No,20,4,1,80,0,8,2,3,7,7,0,5
+25,No,Travel_Rarely,1303,Research & Development,2,4,Life Sciences,1,579,4.0,Male,62,2,1,Research Scientist,3,Divorced,1522,8416,3,Y,No,12,3,3,80,1,14,3,3,7,3,5,7
+36,No,Travel_Rarely,1245,Research & Development,18,4,Life Sciences,1,638,,Male,58,2,5,Research Director,3,Divorced,10726,2125,1,Y,Yes,17,3,3,80,1,31,5,3,31,9,0,9
+18,No,Travel_Rarely,583,Sales,4,1,Marketing,1,885,3.0,Male,87,2,2,Sales Executive,1,Married,2340,18154,1,Y,No,12,3,1,80,0,5,1,4,5,2,0,3
+24,No,Travel_Frequently,553,Research & Development,5,4,Life Sciences,1,428,4.0,Female,74,3,3,Manager,2,Married,6532,23364,6,Y,No,11,3,2,80,2,12,2,3,10,6,8,8
+36,No,Travel_Rarely,1236,Research & Development,1,4,Life Sciences,1,664,4.0,Female,40,2,4,Manager,1,Married,8471,17997,7,Y,No,11,3,1,80,1,21,3,1,3,2,0,2
+22,No,Travel_Rarely,921,Research & Development,1,3,Life Sciences,1,806,4.0,Male,38,1,1,Laboratory Technician,3,Married,2108,24375,3,Y,No,21,4,3,80,2,7,2,3,2,2,0,2
+24,Yes,Travel_Rarely,1045,Sales,4,4,Medical,1,291,4.0,Male,32,1,3,Sales Executive,4,Married,5720,25812,1,Y,No,11,3,3,80,0,14,2,2,14,8,9,8
+21,Yes,Travel_Rarely,1404,Research & Development,17,3,Technical Degree,1,1960,3.0,Male,32,2,1,Laboratory Technician,4,Divorced,1301,18779,5,Y,No,12,3,1,80,1,6,2,2,4,1,0,3
+28,Yes,Travel_Rarely,1180,Research & Development,29,1,Medical,1,282,2.0,Male,70,3,2,Healthcare Representative,1,Married,3670,11354,7,Y,Yes,19,3,2,80,0,17,2,3,1,0,0,0
+31,No,Travel_Rarely,469,Research & Development,2,2,Medical,1,1109,4.0,Male,35,3,4,Manager,1,Married,9715,14399,0,Y,No,17,3,4,80,1,23,3,3,22,6,13,7
+27,No,Travel_Frequently,1467,Sales,11,2,Technical Degree,1,154,,Female,92,3,3,Sales Executive,4,Married,5355,22952,0,Y,No,14,3,3,80,1,10,6,3,9,7,2,8
+31,No,Travel_Rarely,319,Research & Development,24,3,Medical,1,605,,Male,56,3,3,Manufacturing Director,1,Married,4073,6950,1,Y,Yes,21,4,4,80,1,10,5,2,10,9,5,8
+27,No,Travel_Frequently,1302,Research & Development,6,4,Life Sciences,1,1594,1.0,Male,80,4,2,Laboratory Technician,1,Married,3059,19711,3,Y,Yes,13,3,4,80,1,9,3,3,3,2,0,2
+24,No,Travel_Frequently,508,Sales,10,3,Marketing,1,446,2.0,Male,46,2,2,Sales Executive,4,Single,2575,4317,3,Y,No,14,3,3,80,0,9,6,2,7,7,0,1
+29,No,Travel_Rarely,119,Sales,15,4,Marketing,1,1975,,Male,77,3,4,Sales Executive,1,Single,7337,25098,0,Y,No,12,3,1,80,0,21,3,3,20,8,11,10
+30,No,Travel_Rarely,549,Research & Development,7,2,Medical,1,1025,,Female,42,3,2,Manufacturing Director,3,Single,2751,23371,6,Y,No,14,3,2,80,0,8,6,3,2,2,2,1
+18,No,Travel_Rarely,771,Research & Development,1,2,Life Sciences,1,1981,2.0,Male,45,2,2,Healthcare Representative,3,Single,2539,14120,1,Y,No,12,3,2,80,0,4,2,2,4,3,1,2
+35,No,Travel_Rarely,465,Research & Development,1,3,Technical Degree,1,1438,1.0,Male,74,3,1,Research Scientist,4,Married,1881,10205,7,Y,No,12,3,3,80,1,17,2,2,6,5,1,2
+23,Yes,Travel_Frequently,703,Sales,2,3,Life Sciences,1,1379,3.0,Female,90,2,1,Sales Representative,4,Single,1531,11882,7,Y,No,14,3,3,80,0,3,3,4,1,0,0,0
+21,No,Travel_Rarely,718,Research & Development,8,1,Medical,1,1150,2.0,Male,79,2,2,Manufacturing Director,4,Married,2780,17689,1,Y,Yes,15,3,3,80,1,10,2,2,10,7,1,2
+40,No,Travel_Rarely,1082,Sales,2,4,Life Sciences,1,1070,3.0,Female,41,2,3,Sales Executive,3,Married,5877,8392,6,Y,No,11,3,2,80,1,13,4,3,9,4,7,0
+21,No,Travel_Rarely,991,Sales,5,3,Medical,1,1669,1.0,Male,43,2,2,Sales Executive,2,Divorced,2302,3356,1,Y,Yes,13,3,2,80,1,10,3,2,10,0,0,9
+18,No,Travel_Rarely,1230,Research & Development,1,2,Life Sciences,1,872,4.0,Male,33,2,2,Manufacturing Director,4,Married,2626,19146,6,Y,No,22,4,1,80,2,4,2,1,2,2,2,2
+22,No,Travel_Rarely,1339,Sales,5,3,Life Sciences,1,228,2.0,Female,41,3,3,Sales Executive,4,Married,5180,8053,2,Y,No,12,3,3,80,1,12,2,3,10,9,7,4
+24,No,Travel_Rarely,977,Research & Development,2,3,Medical,1,1671,4.0,Male,45,3,2,Research Scientist,2,Divorced,3008,25518,0,Y,No,13,3,3,80,2,10,4,2,9,5,1,6
+39,Yes,Travel_Rarely,607,Research & Development,2,5,Technical Degree,1,1572,3.0,Female,78,2,3,Manufacturing Director,4,Married,5592,14618,0,Y,No,16,3,2,80,1,34,4,3,33,7,1,9
+26,No,Travel_Rarely,1395,Research & Development,9,4,Medical,1,2008,2.0,Male,48,3,2,Research Scientist,3,Single,2803,18698,1,Y,No,19,3,2,80,0,10,5,3,10,7,0,8
+20,No,Travel_Frequently,472,Research & Development,1,1,Technical Degree,1,274,3.0,Male,60,2,2,Manufacturing Director,1,Married,2363,9679,5,Y,No,19,3,3,80,1,6,1,3,2,2,2,0
+30,No,Travel_Rarely,118,Sales,14,2,Life Sciences,1,1598,4.0,Female,84,3,2,Sales Executive,1,Married,2551,11262,1,Y,No,15,3,3,80,1,5,2,3,5,4,1,2
+24,No,Travel_Rarely,427,Research & Development,1,3,Medical,1,78,1.0,Male,33,3,2,Manufacturing Director,4,Married,3389,10877,1,Y,Yes,22,4,2,80,1,9,3,3,9,8,7,8
+19,No,Travel_Frequently,1096,Research & Development,6,3,Other,1,1918,3.0,Male,61,4,1,Laboratory Technician,4,Married,1399,7102,0,Y,No,18,3,1,80,1,8,3,3,7,7,7,7
+44,No,Travel_Rarely,1435,Sales,25,3,Life Sciences,1,81,1.0,Female,99,3,3,Sales Executive,1,Single,4200,2354,7,Y,No,11,3,4,80,0,28,3,2,21,16,7,9
+27,No,Travel_Rarely,1299,Research & Development,27,3,Medical,1,13,3.0,Male,94,3,2,Healthcare Representative,3,Married,2880,16577,6,Y,No,13,3,2,80,2,17,3,2,7,7,7,7
+35,No,Travel_Frequently,1379,Research & Development,16,4,Medical,1,987,3.0,Male,64,4,2,Manufacturing Director,3,Divorced,2786,6759,1,Y,Yes,19,3,3,80,0,20,3,4,19,10,2,7
+18,Yes,Travel_Rarely,156,Sales,12,3,Life Sciences,1,494,,Female,90,4,1,Sales Representative,2,Single,1493,25422,1,Y,No,15,3,4,80,0,1,0,3,1,0,0,0
+28,No,Travel_Rarely,1153,Research & Development,6,2,Other,1,1782,4.0,Female,40,2,1,Laboratory Technician,3,Married,2036,16376,1,Y,No,11,3,2,80,1,5,3,3,5,4,0,4
+24,No,Travel_Rarely,601,Sales,7,5,Marketing,1,1446,,Male,97,3,2,Sales Executive,4,Married,5062,23343,4,Y,No,12,3,3,80,1,7,3,2,4,3,0,3
+21,No,Travel_Rarely,995,Research & Development,9,3,Medical,1,930,3.0,Female,77,3,1,Research Scientist,3,Divorced,1307,9834,5,Y,No,18,3,2,80,1,6,2,3,2,2,2,2
+30,No,Travel_Frequently,1469,Research & Development,9,4,Medical,1,964,4.0,Male,35,3,1,Research Scientist,2,Divorced,1989,25063,8,Y,Yes,14,3,4,80,1,3,2,3,1,1,0,0
+22,No,Travel_Rarely,855,Sales,7,4,Marketing,1,1428,4.0,Female,73,3,2,Sales Executive,1,Divorced,2628,12761,7,Y,No,14,3,2,80,2,8,3,3,3,2,0,2
+27,No,Travel_Rarely,1192,Research & Development,5,2,Medical,1,460,4.0,Male,61,3,2,Manufacturing Director,4,Divorced,3490,23177,7,Y,No,16,3,3,80,2,8,2,2,6,2,0,4
+34,No,Travel_Rarely,488,Sales,2,3,Technical Degree,1,363,3.0,Female,75,1,4,Manager,2,Married,9279,14977,3,Y,Yes,12,3,2,80,1,28,2,2,7,7,7,7
+21,No,Travel_Rarely,332,Human Resources,17,3,Other,1,1419,2.0,Male,51,2,3,Human Resources,1,Single,4393,9769,1,Y,No,13,3,1,80,0,10,3,2,10,9,0,9
+30,No,Non-Travel,458,Research & Development,16,2,Life Sciences,1,1340,3.0,Male,74,3,1,Research Scientist,3,Divorced,1949,8532,9,Y,No,16,3,2,80,1,6,0,3,4,2,0,0
+18,No,Travel_Rarely,253,Research & Development,11,3,Medical,1,511,1.0,Female,43,3,1,Research Scientist,2,Married,1234,24440,1,Y,No,13,3,4,80,1,2,1,3,2,1,1,2
+20,No,Travel_Rarely,155,Research & Development,4,3,Life Sciences,1,2064,2.0,Male,87,4,2,Manufacturing Director,2,Married,3378,5174,1,Y,Yes,20,4,2,80,1,6,0,3,6,2,0,3
+27,Yes,Travel_Rarely,530,Sales,3,1,Life Sciences,1,967,3.0,Male,51,2,3,Sales Executive,4,Married,5678,5518,1,Y,Yes,11,3,1,80,1,16,6,3,16,7,3,7
+33,No,Travel_Rarely,556,Research & Development,25,2,Life Sciences,1,1888,2.0,Female,93,2,2,Manufacturing Director,4,Married,3248,23888,0,Y,No,13,3,4,80,2,10,2,2,9,8,3,8
+23,No,Travel_Rarely,1003,Sales,5,3,Technical Degree,1,1749,1.0,Male,51,3,2,Sales Executive,3,Married,4590,20943,1,Y,No,19,3,3,80,1,6,3,3,5,2,0,2
+33,No,Travel_Rarely,1316,Research & Development,29,3,Medical,1,192,3.0,Male,83,3,1,Research Scientist,4,Single,1898,9752,5,Y,No,13,3,2,80,0,9,2,2,6,5,0,3
+18,No,Non-Travel,1123,Research & Development,16,2,Medical,1,22,4.0,Male,96,4,1,Laboratory Technician,4,Divorced,1614,7324,1,Y,Yes,13,3,2,80,2,1,2,2,1,0,0,0
+25,No,Travel_Rarely,1397,Research & Development,1,5,Life Sciences,1,683,2.0,Male,42,3,1,Research Scientist,4,Married,1480,7660,1,Y,No,12,3,4,80,1,10,4,2,10,9,8,8
+22,Yes,Travel_Rarely,740,Sales,1,3,Life Sciences,1,1562,2.0,Male,64,2,2,Sales Executive,1,Married,5342,5323,1,Y,No,11,3,4,80,1,10,4,3,10,8,6,7
+19,No,Travel_Rarely,1167,Sales,5,3,Other,1,2060,4.0,Female,30,2,1,Sales Representative,3,Single,1631,21378,0,Y,No,18,3,4,80,0,5,2,3,4,2,0,0

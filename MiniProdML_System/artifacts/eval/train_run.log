@@ -1,0 +1,21 @@
+{
+  "trained_at": "2026-08-02T11:55:22",
+  "train_rows": 1176,
+  "test_rows": 294,
+  "baseline": {
+    "model": "logistic_regression_baseline",
+    "accuracy": 0.7585,
+    "precision": 0.3667,
+    "recall": 0.7021,
+    "roc_auc": 0.8036
+  },
+  "candidate": {
+    "model": "xgboost_candidate",
+    "accuracy": 0.8673,
+    "precision": 0.6538,
+    "recall": 0.3617,
+    "roc_auc": 0.7492
+  },
+  "promoted": "logistic_regression_baseline",
+  "promotion_reason": "Candidate ROC-AUC 0.7492 does not meet promotion rule (>= 0.75 and within 0.01 AUC of baseline 0.8036)."
+}
